@@ -8,7 +8,11 @@
  - FAQ
  - Dependencies
 
+## ~~Using the program~~
+ - Argument details
+
 ## Methods
+ - Test data generation
  - parallelization
  - regex
  - ~~class details~~
