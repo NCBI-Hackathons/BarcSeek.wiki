@@ -1,4 +1,4 @@
-# BarcSeq
+# BarcSeek ![alt text](https://i.imgur.com/Bxh9lGc.png)
 
 ## General Information
  - Installation
